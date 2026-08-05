@@ -1,5 +1,5 @@
 name: 'Calendar Hours Client'
 type: module
 description: 'Client Application to query and display Hours'
-core_version_requirement: ^9 || ^10
+core_version_requirement: ^9 || ^10 || ^11
 package: Calendar Hours

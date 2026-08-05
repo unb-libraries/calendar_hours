@@ -1,7 +1,7 @@
 name: 'Google Calendar Hours'
 type: module
 description: 'Connect to Google Calendar API'
-core_version_requirement: ^9 || ^10
+core_version_requirement: ^9 || ^10 || ^11
 package: Calendar Hours
 dependencies:
   - calendar_hours_server
