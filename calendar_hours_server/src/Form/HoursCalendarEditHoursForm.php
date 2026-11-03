@@ -237,7 +237,7 @@ class HoursCalendarEditHoursForm extends EntityForm {
    * @return \Drupal\Core\Datetime\DrupalDateTime
    *   A date time object.
    */
-  protected function getDate(FormStateInterface $form_state = NULL) {
+  protected function getDate(?FormStateInterface $form_state = NULL) {
     $timezone = $this->getCalendar()->getTimezone();
     if ($form_state && $form_state->hasValue('date')) {
       $date = DrupalDateTime::createFromFormat(

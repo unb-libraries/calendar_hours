@@ -27,7 +27,7 @@ class HoursCalendarStorage extends ConfigEntityStorage implements HoursCalendarS
 
   protected $apiManager;
 
-  public function __construct(EntityTypeInterface $entity_type, ConfigFactoryInterface $config_factory, CalendarApiPluginManager $api_manager, UuidInterface $uuid_service, LanguageManagerInterface $language_manager, MemoryCacheInterface $memory_cache = NULL) {
+  public function __construct(EntityTypeInterface $entity_type, ConfigFactoryInterface $config_factory, CalendarApiPluginManager $api_manager, UuidInterface $uuid_service, LanguageManagerInterface $language_manager, MemoryCacheInterface $memory_cache) {
     $this->apiManager = $api_manager;
     parent::__construct($entity_type, $config_factory, $uuid_service, $language_manager, $memory_cache);
   }
@@ -43,7 +43,7 @@ class HoursCalendarStorage extends ConfigEntityStorage implements HoursCalendarS
     );
   }
 
-  public function loadMultiple(array $ids = NULL) {
+  public function loadMultiple(?array $ids = NULL) {
     $hours_calendars = parent::loadMultiple($ids);
     /** @var HoursCalendar $hours_calendar */
     foreach ($hours_calendars as $hours_calendar) {
